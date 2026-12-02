@@ -1,0 +1,9 @@
+{
+  "device_rows": 65,
+  "experiment_records": 140,
+  "unverified_labels": 5,
+  "complete_jv_rows": 55,
+  "missing_jv_cells": 40,
+  "unresolved_experiment_protocols": 0,
+  "coverage_file": "C:\\Users\\masou\\$HOME\\Documents\\Perovskite_ML\\Project Extractor-V18.6\\Perovskite_ML_dataset_publication_acceptance.csv"
+}
